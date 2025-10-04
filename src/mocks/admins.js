@@ -1,0 +1,16 @@
+export const mockAdminUsers = [
+  {
+    id: 2,
+    name: 'Admin User 2',
+    email: 'admin@mailinator.com',
+    role: 'Admin',
+    status: 'Active',
+  },
+  {
+    id: 1,
+    name: 'Admin User',
+    email: 'admin@yopmail.com',
+    role: 'Admin',
+    status: 'Active',
+  },
+]

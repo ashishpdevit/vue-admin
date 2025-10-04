@@ -1,0 +1,38 @@
+export const mockCustomers = [
+  {
+    id: 301,
+    name: 'Olivia Rhye',
+    email: 'olivia.rhye@example.com',
+    segment: 'Enterprise',
+    status: 'Active',
+    lifetimeValue: 12890,
+    lastOrderAt: '2025-09-21T08:15:00Z',
+  },
+  {
+    id: 302,
+    name: 'William Kim',
+    email: 'william.kim@example.com',
+    segment: 'SMB',
+    status: 'Active',
+    lifetimeValue: 8275,
+    lastOrderAt: '2025-09-18T14:05:00Z',
+  },
+  {
+    id: 303,
+    name: 'Sophia Patel',
+    email: 'sophia.patel@example.com',
+    segment: 'SMB',
+    status: 'At Risk',
+    lifetimeValue: 4521,
+    lastOrderAt: '2025-08-29T10:45:00Z',
+  },
+  {
+    id: 304,
+    name: 'Jackson Lee',
+    email: 'jackson.lee@example.com',
+    segment: 'Enterprise',
+    status: 'Inactive',
+    lifetimeValue: 20340,
+    lastOrderAt: '2025-02-14T17:20:00Z',
+  },
+]
