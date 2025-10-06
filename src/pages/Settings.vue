@@ -1,18 +1,18 @@
 <template>
   <section class="space-y-8">
-    <div class="glass-panel rounded-3xl px-6 py-7 sm:px-10 sm:py-8">
+    <div class="glass-panel rounded-3xl px-6 py-7 sm:px-6 sm:py-4">
       <div class="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
         <div class="space-y-2">
           <p class="text-xs uppercase tracking-[0.3em] text-neutral-400">Configuration</p>
           <h1 class="text-3xl font-heading font-semibold text-neutral-900">Platform settings</h1>
           <p class="text-sm text-neutral-500">Update global branding, notifications, and maintenance options.</p>
-          <p v-if="lastSaved" class="text-xs uppercase tracking-[0.3em] text-neutral-400">Last saved · {{ lastSaved }}</p>
+          <p v-if="lastSaved" class="text-xs uppercase tracking-[0.3em] text-neutral-400">Last saved ï¿½ {{ lastSaved }}</p>
         </div>
         <div class="flex items-center gap-3">
           <Badge :color="statusBadge">{{ statusLabel }}</Badge>
           <Button :disabled="saving" @click="handleSave">
             <i class="fa-solid fa-floppy-disk mr-2"></i>
-            {{ saving ? 'Saving…' : 'Save changes' }}
+            {{ saving ? 'Savingï¿½' : 'Save changes' }}
           </Button>
         </div>
       </div>
@@ -26,7 +26,7 @@
           <div class="mt-6 grid gap-5 sm:grid-cols-2">
             <div class="sm:col-span-2">
               <label class="form-label" for="site-name">Site name</label>
-              <input id="site-name" v-model="form.siteName" type="text" class="input-field mt-2" placeholder="Metronic Vue Admin" />
+              <input id="site-name" v-model="form.siteName" type="text" class="input-field mt-2" placeholder="Vue Admin" />
             </div>
             <div class="sm:col-span-2">
               <label class="form-label" for="support-email">Support email</label>
@@ -97,7 +97,7 @@
           <ul class="mt-5 space-y-4 text-sm text-neutral-500">
             <li class="flex items-center gap-3">
               <span class="badge-pill bg-success-light text-success-dark">PASS</span>
-              Backups replicated · 12 minutes ago
+              Backups replicated ï¿½ 12 minutes ago
             </li>
             <li class="flex items-center gap-3">
               <span class="badge-pill bg-warning-light text-warning-dark">CHECK</span>

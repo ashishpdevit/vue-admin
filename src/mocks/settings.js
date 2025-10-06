@@ -1,6 +1,6 @@
 export const mockAppSettings = {
-  siteName: 'Metronic Vue Admin',
-  supportEmail: 'support@metronic.app',
+  siteName: 'Vue Admin',
+  supportEmail: 'admin@yopmail.com',
   timezone: 'UTC',
   releaseChannel: 'stable',
   notifyAdmins: true,

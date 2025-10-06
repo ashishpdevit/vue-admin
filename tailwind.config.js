@@ -1,4 +1,4 @@
-/** @type {import('tailwindcss').Config} */
+﻿/** @type {import('tailwindcss').Config} */
 export default {
   content: ['./index.html', './src/**/*.{vue,js,ts,jsx,tsx}'],
   theme: {
@@ -29,6 +29,11 @@ export default {
           dark: '#E03D52',
           light: '#FFE2E5',
         },
+        info: {
+          DEFAULT: '#8950FC',
+          dark: '#6135C4',
+          light: '#EEE5FF',
+        },
         neutral: {
           50: '#F9FAFB',
           100: '#F1F5F9',
@@ -48,8 +53,8 @@ export default {
         'glass': '0 12px 40px -18px rgba(15, 23, 42, 0.3)',
       },
       backgroundImage: {
-        'metronic-gradient': 'linear-gradient(135deg, rgba(54, 153, 255, 0.12) 0%, rgba(27, 197, 189, 0.12) 100%)',
-        'metronic-radial': 'radial-gradient(circle at top left, rgba(54, 153, 255, 0.2), rgba(54, 153, 255, 0))',
+        'theme-gradient': 'linear-gradient(135deg, rgba(54, 153, 255, 0.12) 0%, rgba(27, 197, 189, 0.12) 100%)',
+        'theme-radial': 'radial-gradient(circle at top left, rgba(54, 153, 255, 0.2), rgba(54, 153, 255, 0))',
       },
       borderRadius: {
         xl: '0.75rem',
@@ -60,3 +65,5 @@ export default {
   },
   plugins: [],
 }
+
+

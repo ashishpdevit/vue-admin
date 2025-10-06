@@ -1,4 +1,4 @@
-<template>
+﻿<template>
   <span :class="['badge-pill', toneClass]">
     <slot />
   </span>
@@ -16,6 +16,7 @@ const toneClass = computed(() => {
     primary: 'bg-primary-light text-primary-dark',
     success: 'bg-success-light text-success-dark',
     warning: 'bg-warning-light text-warning-dark',
+    info: 'bg-info-light text-info-dark',
     danger: 'bg-danger-light text-danger-dark',
     neutral: 'bg-neutral-100 text-neutral-600',
   }
@@ -30,3 +31,4 @@ const toneClass = computed(() => {
   return palette[key] ?? palette.neutral
 })
 </script>
+

@@ -1,4 +1,4 @@
-<template>
+﻿<template>
   <transition name="fade">
     <div
       v-if="isSidebarOpen"
@@ -21,7 +21,7 @@
         </span>
         <div class="leading-tight">
           <p class="text-xs uppercase tracking-[0.3em] text-neutral-400">Admin Panel</p>
-          <p class="text-lg font-semibold text-neutral-900">Metronic Vue</p>
+          <p class="text-lg font-semibold text-neutral-900">Vue</p>
         </div>
       </div>
       <button class="md:hidden rounded-xl p-2 text-neutral-500 hover:bg-neutral-100" @click="closeSidebar">
@@ -54,7 +54,7 @@
       </div>
     </nav>
 
-    <footer class="border-t border-white/40 px-6 py-5">
+    <footer class="border-t border-white/40 px-4 py-5">
       <div class="rounded-2xl bg-primary text-white px-5 py-4 shadow-floating">
         <p class="text-xs uppercase tracking-[0.3em] opacity-75">Support</p>
         <p class="text-base font-semibold">Need help?</p>
@@ -83,6 +83,7 @@ const links = [
   { to: '/admins', label: 'Admins', icon: 'fa-solid fa-user-shield', hint: 'Team' },
   { to: '/customers', label: 'Customers', icon: 'fa-solid fa-users', hint: 'CRM' },
   { to: '/products', label: 'Products', icon: 'fa-solid fa-box-open', hint: 'Catalog' },
+  { to: '/orders', label: 'Orders', icon: 'fa-solid fa-receipt', hint: 'Fulfillment' },
   { to: '/settings', label: 'Settings', icon: 'fa-solid fa-sliders', hint: 'Configure' },
 ]
 
@@ -98,3 +99,4 @@ const handleNavigate = () => {
   if (window.innerWidth < 768) closeSidebar()
 }
 </script>
+

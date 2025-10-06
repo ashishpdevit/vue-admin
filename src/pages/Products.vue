@@ -1,17 +1,17 @@
 <template>
   <section class="space-y-8">
-    <div class="glass-panel rounded-3xl px-6 py-7 sm:px-10 sm:py-8">
+    <div class="glass-panel rounded-3xl px-6 py-7 sm:px-6 sm:py-4">
       <div class="flex flex-col gap-6 xl:flex-row xl:items-center xl:justify-between">
         <div class="space-y-2">
           <p class="text-xs uppercase tracking-[0.3em] text-neutral-400">Catalog</p>
           <h1 class="text-3xl font-heading font-semibold text-neutral-900">Products</h1>
           <p class="text-sm text-neutral-500">{{ summaryText }}</p>
-          <p class="text-xs uppercase tracking-[0.3em] text-neutral-400">Last sync · {{ lastSync }}</p>
+          <p class="text-xs uppercase tracking-[0.3em] text-neutral-400">Last sync ï¿½ {{ lastSync }}</p>
         </div>
         <div class="flex flex-col gap-3 sm:flex-row sm:items-center">
           <Button variant="outline" :disabled="loading || !products.length || exporting" @click="handleExport">
             <i class="fa-regular fa-file-lines mr-2"></i>
-            {{ exporting ? 'Exporting…' : 'Export' }}
+            {{ exporting ? 'Exportingï¿½' : 'Export' }}
           </Button>
           <Button @click="handleCreate">
             <i class="fa-solid fa-plus mr-2"></i>
@@ -22,7 +22,7 @@
     </div>
 
     <div class="card overflow-hidden">
-      <div class="border-b border-neutral-100 bg-neutral-50/60 px-6 py-5">
+      <div class="border-b border-neutral-100 bg-neutral-50/60 px-4 py-5">
         <div class="grid gap-4 xl:grid-cols-[minmax(0,2fr)_auto_auto_auto] xl:items-center">
           <div class="relative">
             <i class="fa-solid fa-magnifying-glass pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-neutral-400"></i>
@@ -66,7 +66,7 @@
           <template #cell-name="{ row }">
             <div class="flex flex-col">
               <span class="font-semibold text-neutral-900">{{ row.name }}</span>
-              <span class="text-xs text-neutral-400">SKU · {{ row.sku }}</span>
+              <span class="text-xs text-neutral-400">SKU ï¿½ {{ row.sku }}</span>
             </div>
           </template>
           <template #cell-category="{ value }">
@@ -158,7 +158,7 @@ const columns = [
 ]
 
 const summaryText = computed(() => {
-  if (loading.value) return 'Loading products…'
+  if (loading.value) return 'Loading productsï¿½'
   if (products.value.length) {
     const total = totalItems.value
     return `${total} product${total === 1 ? '' : 's'} in catalog`
@@ -246,16 +246,16 @@ const formatCurrency = (value) => {
 
 const formatStock = (value) => {
   const qty = Number(value ?? 0)
-  if (Number.isNaN(qty)) return '—'
+  if (Number.isNaN(qty)) return 'ï¿½'
   if (qty === 0) return 'Out of stock'
   if (qty < 10) return `${qty} low`
   return `${qty} units`
 }
 
 const formatDate = (value) => {
-  if (!value) return '—'
+  if (!value) return 'ï¿½'
   const date = new Date(value)
-  if (Number.isNaN(date.getTime())) return '—'
+  if (Number.isNaN(date.getTime())) return 'ï¿½'
   return date.toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' })
 }
 

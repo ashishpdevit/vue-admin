@@ -1,13 +1,13 @@
 <template>
   <section class="space-y-8">
     <div class="relative overflow-hidden rounded-3xl bg-primary text-white shadow-floating">
-      <div class="absolute inset-0 bg-metronic-radial"></div>
-      <div class="relative z-10 flex flex-col gap-6 px-6 py-8 sm:px-10 sm:py-10 lg:flex-row lg:items-center lg:justify-between">
+      <div class="absolute inset-0 bg-theme-radial"></div>
+      <div class="relative z-10 flex flex-col gap-6 px-6 py-8 sm:px-8 sm:py-6 lg:flex-row lg:items-center lg:justify-between">
         <div class="space-y-3 max-w-xl">
           <p class="text-xs uppercase tracking-[0.3em] opacity-75">Executive Overview</p>
           <h1 class="text-3xl font-heading font-semibold">Welcome back, {{ userName }}!</h1>
           <p class="text-sm text-white/80">
-            Monitor revenue, pipeline, and platform health with live metrics styled after Metronic.
+            Monitor revenue, pipeline, and platform health with live metrics styled after our theme.
           </p>
         </div>
         <div class="grid w-full max-w-md grid-cols-2 gap-3">

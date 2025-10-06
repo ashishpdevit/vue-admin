@@ -1,12 +1,12 @@
 <template>
   <section class="space-y-8">
-    <div class="glass-panel rounded-3xl px-6 py-7 sm:px-10 sm:py-8">
+    <div class="glass-panel rounded-3xl px-6 py-7 sm:px-6 sm:py-4">
       <div class="flex flex-col gap-6 xl:flex-row xl:items-center xl:justify-between">
         <div class="space-y-2">
           <p class="text-xs uppercase tracking-[0.3em] text-neutral-400">Team</p>
           <h1 class="text-3xl font-heading font-semibold text-neutral-900">Admins</h1>
           <p class="text-sm text-neutral-500">{{ summaryText }}</p>
-          <p class="text-xs uppercase tracking-[0.3em] text-neutral-400">Last sync · {{ lastSync }}</p>
+          <p class="text-xs uppercase tracking-[0.3em] text-neutral-400">Last sync ï¿½ {{ lastSync }}</p>
         </div>
         <div class="flex flex-col gap-3 sm:flex-row sm:items-center">
           <Button
@@ -17,7 +17,7 @@
             @click="handleExport"
           >
             <i class="fa-regular fa-file-lines mr-2"></i>
-            {{ exporting ? 'Exporting…' : 'Export' }}
+            {{ exporting ? 'Exportingï¿½' : 'Export' }}
           </Button>
           <Button type="button" class="sm:min-w-[140px]" @click="handleCreate">
             <i class="fa-solid fa-plus mr-2"></i>
@@ -28,7 +28,7 @@
     </div>
 
     <div class="card overflow-hidden">
-      <div class="border-b border-neutral-100 bg-neutral-50/60 px-6 py-5">
+      <div class="border-b border-neutral-100 bg-neutral-50/60 px-4 py-5">
         <div class="grid gap-4 md:grid-cols-[minmax(0,2fr)_auto_auto] md:items-center">
           <div class="relative">
             <i class="fa-solid fa-magnifying-glass pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-neutral-400"></i>
@@ -65,7 +65,7 @@
           <template #cell-name="{ row }">
             <div class="flex flex-col">
               <span class="font-semibold text-neutral-900">{{ row.name }}</span>
-              <span class="text-xs text-neutral-400">ID · {{ row.id }}</span>
+              <span class="text-xs text-neutral-400">ID ï¿½ {{ row.id }}</span>
             </div>
           </template>
           <template #cell-email="{ value }">
@@ -156,7 +156,7 @@ const columns = [
 ]
 
 const summaryText = computed(() => {
-  if (loading.value) return 'Loading admins…'
+  if (loading.value) return 'Loading adminsï¿½'
   if (admins.value.length) {
     const total = totalItems.value
     return `${total} admin${total === 1 ? '' : 's'} synced`

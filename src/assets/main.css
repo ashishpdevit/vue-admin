@@ -14,7 +14,7 @@ body,
 
 body {
   @apply bg-neutral-50 text-neutral-700 font-sans antialiased;
-  background-image: theme('backgroundImage.metronic-gradient');
+  background-image: theme('backgroundImage.theme-gradient');
 }
 
 main {
@@ -35,7 +35,7 @@ main {
 }
 
 .card-header {
-  @apply px-6 py-5 border-b border-neutral-100 text-sm font-semibold uppercase tracking-wide text-neutral-500;
+  @apply px-4 py-5 border-b border-neutral-100 text-sm font-semibold uppercase tracking-wide text-neutral-500;
 }
 
 .card-body {
